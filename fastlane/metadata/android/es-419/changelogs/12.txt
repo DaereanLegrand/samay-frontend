@@ -1,0 +1,9 @@
+Juego presencial más pulido. La ronda de Verdad o Reto ahora muestra la
+consigna en una tarjeta limpia con encabezado de turno en dos líneas, "Listo"
+para sumar y "Pasar" para saltar, y un contador de rondas por jugador. Las
+rondas son por jugador (ajustes 3/5/7 más un lápiz para cualquier número), así
+todos tienen los mismos turnos.
+
+La preparación es más simple: escribe cuántos juegan, reutiliza un grupo guardado
+con un toque o agrega a quienes ya jugaron contigo. La página de cada juego es
+un único "Jugar ahora" más tus partidas.

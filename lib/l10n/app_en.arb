@@ -1,0 +1,1410 @@
+{
+  "@@locale": "en",
+  "commonOk": "OK",
+  "@commonOk": {
+    "description": "Generic confirmation button label"
+  },
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+  "commonAccept": "Accept",
+  "@commonAccept": {
+    "description": "Generic accept button label"
+  },
+  "commonReject": "Reject",
+  "@commonReject": {
+    "description": "Generic reject button label"
+  },
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+  "commonClose": "Close",
+  "@commonClose": {
+    "description": "Generic close button label"
+  },
+  "commonCreate": "Create",
+  "@commonCreate": {
+    "description": "Generic create button label"
+  },
+  "commonSave": "Save",
+  "@commonSave": {
+    "description": "Generic save button label"
+  },
+  "commonDelete": "Delete",
+  "@commonDelete": {
+    "description": "Generic delete button label"
+  },
+  "commonContinue": "Continue",
+  "@commonContinue": {
+    "description": "Advances to the next step"
+  },
+  "commonBack": "Back",
+  "@commonBack": {
+    "description": "Generic back button label"
+  },
+  "commonEmail": "Email",
+  "@commonEmail": {
+    "description": "Email input field label"
+  },
+  "commonUser": "User",
+  "@commonUser": {
+    "description": "Generic fallback user display name"
+  },
+  "commonGroup": "Group",
+  "@commonGroup": {
+    "description": "Generic fallback group display name"
+  },
+  "commonError": "Error",
+  "@commonError": {
+    "description": "Generic error dialog title"
+  },
+  "commonInvite": "Invite",
+  "@commonInvite": {
+    "description": "Generic invite button label"
+  },
+  "commonMoreOptions": "More options",
+  "@commonMoreOptions": {
+    "description": "Accessibility tooltip for icon-only overflow menus"
+  },
+  "welcomeSamay": "samay",
+  "@welcomeSamay": {
+    "description": "Welcome screen brand wordmark"
+  },
+  "authContinueWithApple": "Continue with Apple",
+  "@authContinueWithApple": {
+    "description": "Sign in with Apple button label"
+  },
+  "authContinueWithGoogle": "Continue with Google",
+  "@authContinueWithGoogle": {
+    "description": "Google sign-in button label"
+  },
+  "authEmailAlreadyRegistered": "Email already registered",
+  "@authEmailAlreadyRegistered": {
+    "description": "Dialog title when the email already has an account"
+  },
+  "authPrivacyPolicy": "I accept the Privacy Policy",
+  "@authPrivacyPolicy": {
+    "description": "Privacy policy checkbox label"
+  },
+  "authPrivacyPolicySubtitle": "Learn how we handle your personal data",
+  "@authPrivacyPolicySubtitle": {
+    "description": "Privacy policy checkbox subtitle"
+  },
+  "authServiceTerms": "I accept the Terms of Service",
+  "@authServiceTerms": {
+    "description": "Terms of service checkbox label"
+  },
+  "authServiceTermsSubtitle": "Terms of use of the application",
+  "@authServiceTermsSubtitle": {
+    "description": "Terms of service checkbox subtitle"
+  },
+  "authPasswordTooWeak": "The password must be at least 8 characters and contain a number.",
+  "@authPasswordTooWeak": {
+    "description": "Validation error for a weak password"
+  },
+  "bannedTitle": "Account suspended",
+  "@bannedTitle": {
+    "description": "Ban screen title shown to suspended users"
+  },
+  "bannedDefaultBody": "Your account has been suspended.",
+  "@bannedDefaultBody": {
+    "description": "Ban screen body shown when no ban reason was stored"
+  },
+  "bannedReasonLabel": "Reason: {reason}",
+  "@bannedReasonLabel": {
+    "description": "Ban screen body including the stored ban reason",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "friendsTitle": "friends",
+  "@friendsTitle": {
+    "description": "Friends list screen app bar title"
+  },
+  "friendsBlockedTitle": "blocked",
+  "@friendsBlockedTitle": {
+    "description": "Blocked users screen app bar title"
+  },
+  "friendsNoneBlocked": "You haven't blocked anyone",
+  "@friendsNoneBlocked": {
+    "description": "Empty state when the user has not blocked anyone"
+  },
+  "profileBlockedUnblockPrompt": "User is blocked. Unblock?",
+  "@profileBlockedUnblockPrompt": {
+    "description": "Shadow block (E3/E4)"
+  },
+  "friendsUnblock": "Unblock",
+  "@friendsUnblock": {
+    "description": "Unblock button label"
+  },
+  "friendsSearchHint": "Search among friends",
+  "@friendsSearchHint": {
+    "description": "Search field hint on the friends list"
+  },
+  "friendsNoneYet": "No friends yet",
+  "@friendsNoneYet": {
+    "description": "Empty state heading when the user has no friends"
+  },
+  "friendsSearchPrompt": "Search for users to add friends",
+  "@friendsSearchPrompt": {
+    "description": "Empty state helper text prompting a user search"
+  },
+  "friendsNoResults": "No results",
+  "@friendsNoResults": {
+    "description": "Empty state when the friends filter matches nothing"
+  },
+  "friendsRequestsTitle": "requests",
+  "@friendsRequestsTitle": {
+    "description": "Requests screen app bar title"
+  },
+  "friendsTabReceived": "Received",
+  "@friendsTabReceived": {
+    "description": "Requests screen tab label"
+  },
+  "friendsTabSent": "Sent",
+  "@friendsTabSent": {
+    "description": "Requests screen tab label"
+  },
+  "friendsTabInvites": "Invitations",
+  "@friendsTabInvites": {
+    "description": "Requests screen tab label"
+  },
+  "friendsNoReceived": "No received requests",
+  "@friendsNoReceived": {
+    "description": "Empty state for the received-requests tab"
+  },
+  "friendsNoSent": "No sent requests",
+  "@friendsNoSent": {
+    "description": "Empty state for the sent-requests tab"
+  },
+  "friendsSentYouRequest": "Sent you a request",
+  "@friendsSentYouRequest": {
+    "description": "Subtitle for a received friend request"
+  },
+  "friendsRequestSent": "Request sent",
+  "@friendsRequestSent": {
+    "description": "Subtitle for a sent friend request and snackbar after sending one"
+  },
+  "friendsNoInvites": "No invitations",
+  "@friendsNoInvites": {
+    "description": "Empty state for the group-invites tab"
+  },
+  "friendsSearchUsers": "search",
+  "@friendsSearchUsers": {
+    "description": "User search screen app bar title"
+  },
+  "friendsSearchPlaceholder": "Search by username",
+  "@friendsSearchPlaceholder": {
+    "description": "Search field hint on the user search screen"
+  },
+  "friendsNoUsersFound": "No users found",
+  "@friendsNoUsersFound": {
+    "description": "Empty state when the user search matches nothing"
+  },
+  "friendsStatusAccepted": "Friends",
+  "@friendsStatusAccepted": {
+    "description": "Friendship status label for accepted friends"
+  },
+  "friendsStatusPending": "Requested",
+  "@friendsStatusPending": {
+    "description": "Friendship status label for pending requests"
+  },
+  "friendsStatusBlocked": "Blocked",
+  "@friendsStatusBlocked": {
+    "description": "Friendship status label for blocked users"
+  },
+  "friendsAddFriendButton": "Add",
+  "@friendsAddFriendButton": {
+    "description": "Send-friend-request button label"
+  },
+  "friendsMutualAcceptedTitle": "Request accepted!",
+  "@friendsMutualAcceptedTitle": {
+    "description": "Mutual-friend dialog title when a friend request is accepted instantly (R15)"
+  },
+  "friendsMutualAcceptedBody": "You both sent a request: you are friends now.",
+  "@friendsMutualAcceptedBody": {
+    "description": "Mutual-friend dialog body when a friend request is accepted instantly (R15)"
+  },
+  "groupsCreateGroup": "create",
+  "@groupsCreateGroup": {
+    "description": "Create-group screen Header title (verbatim/lowercase)"
+  },
+  "groupsCreateGroupAction": "Create group",
+  "@groupsCreateGroupAction": {
+    "description": "Create-group action button label (Title Case)"
+  },
+  "groupsRequests": "Requests",
+  "@groupsRequests": {
+    "description": "Friend-requests shortcut button label"
+  },
+  "socialTitle": "social",
+  "@socialTitle": {
+    "description": "Social tab screen app bar title"
+  },
+  "socialTabGroups": "Groups",
+  "@socialTabGroups": {
+    "description": "Social screen inner pill tab label (groups sub-tab)"
+  },
+  "socialTabFriends": "Friends",
+  "@socialTabFriends": {
+    "description": "Social screen inner pill tab label (friends sub-tab)"
+  },
+  "socialSearchTooltip": "Search users",
+  "@socialSearchTooltip": {
+    "description": "Tooltip for the magnifier (search) icon button in the Amigos sub-tab"
+  },
+  "groupsNoneYet": "You don't belong to any group",
+  "@groupsNoneYet": {
+    "description": "Empty state heading when the user belongs to no group"
+  },
+  "groupsNoneYetSubtitle": "Create a group or join an existing one",
+  "@groupsNoneYetSubtitle": {
+    "description": "Empty state helper text on the my-groups screen"
+  },
+  "groupsLimitReached": "Limit reached",
+  "@groupsLimitReached": {
+    "description": "Dialog title when the host group limit is reached"
+  },
+  "groupsLimitReachedBody": "You've reached the limit of 5 groups as a host. Upgrade your subscription to create more.",
+  "@groupsLimitReachedBody": {
+    "description": "Dialog body explaining the 5-group host limit"
+  },
+  "groupsCreatedSnack": "Group created",
+  "@groupsCreatedSnack": {
+    "description": "Snackbar after creating a group"
+  },
+  "groupsAddCover": "Add cover photo",
+  "@groupsAddCover": {
+    "description": "Cover photo placeholder label"
+  },
+  "groupsNameLabel": "Group name",
+  "@groupsNameLabel": {
+    "description": "Group-name input label"
+  },
+  "groupsDescriptionOptional": "Description (optional)",
+  "@groupsDescriptionOptional": {
+    "description": "Optional group-description input label"
+  },
+  "groupsTabMembers": "Members",
+  "@groupsTabMembers": {
+    "description": "Group detail tab label"
+  },
+  "groupsInvitePending": "Pending invite",
+  "@groupsInvitePending": {
+    "description": "Badge on a group row whose membership is still an unaccepted invitation"
+  },
+  "groupsInvitePendingBody": "You have been invited to this group. Accept to join it.",
+  "@groupsInvitePendingBody": {
+    "description": "Body of the invited-user state on the group detail screen"
+  },
+  "groupsLeave": "Leave group",
+  "@groupsLeave": {
+    "description": "Leave-group menu item and dialog title"
+  },
+  "groupsFrozenBanner": "Frozen group — upgrade your subscription or transfer the host role",
+  "@groupsFrozenBanner": {
+    "description": "Banner shown on a frozen group"
+  },
+  "groupsMembersCountShort": "{count} members",
+  "@groupsMembersCountShort": {
+    "description": "Group detail: member count without the cap",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsNoMembers": "No members",
+  "@groupsNoMembers": {
+    "description": "Empty state when a group has no members"
+  },
+  "groupsConfirmLeave": "Are you sure?",
+  "@groupsConfirmLeave": {
+    "description": "Leave-group confirmation dialog body"
+  },
+  "groupsAbandon": "Leave",
+  "@groupsAbandon": {
+    "description": "Confirm button on the leave-group dialog"
+  },
+  "groupsPromoteStaff": "Make staff",
+  "@groupsPromoteStaff": {
+    "description": "Member-actions sheet option that promotes a member to staff (R17)"
+  },
+  "groupsRoleHost": "Host",
+  "groupsRoleStaff": "Staff",
+  "groupsRoleMember": "Member",
+  "groupsDemoteMember": "Make member",
+  "@groupsDemoteMember": {
+    "description": "Member-actions sheet option that demotes a staff to member (R17)"
+  },
+  "groupsKickMember": "Remove from group",
+  "@groupsKickMember": {
+    "description": "Member-actions sheet option that kicks a member (R17)"
+  },
+  "groupsKickConfirmTitle": "Remove {name}?",
+  "@groupsKickConfirmTitle": {
+    "description": "Kick-confirmation dialog title (R17)",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupsKickConfirmBody": "This action cannot be undone.",
+  "@groupsKickConfirmBody": {
+    "description": "Kick-confirmation dialog body (R17)"
+  },
+  "groupsKick": "Remove",
+  "@groupsKick": {
+    "description": "Confirm button of the kick-confirmation dialog (R17)"
+  },
+  "groupsNotFound": "The group was not found",
+  "@groupsNotFound": {
+    "description": "Error view message when the group detail fails to load"
+  },
+  "groupsMembersTitle": "members",
+  "@groupsMembersTitle": {
+    "description": "Group members screen app bar title"
+  },
+  "groupsInviteTitle": "invite",
+  "@groupsInviteTitle": {
+    "description": "Invite screen app bar title"
+  },
+  "groupsInviteCount": "Invite ({count})",
+  "@groupsInviteCount": {
+    "description": "Invite action button label with the number of selected users",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsInvitedCount": "{count} invited",
+  "@groupsInvitedCount": {
+    "description": "Snackbar confirming how many users were invited",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsSearchUsersHint": "Search here...",
+  "@groupsSearchUsersHint": {
+    "description": "Search field hint on the invite screen"
+  },
+  "groupsNoResults": "No results",
+  "@groupsNoResults": {
+    "description": "Empty state when the invite search matches nothing"
+  },
+  "profileTitle": "profile",
+  "@profileTitle": {
+    "description": "Profile screen app bar title"
+  },
+  "profileEditTitle": "edit",
+  "@profileEditTitle": {
+    "description": "Edit-profile screen app bar title"
+  },
+  "profileSettingsTitle": "settings",
+  "@profileSettingsTitle": {
+    "description": "Settings screen app bar title"
+  },
+  "profileNotifications": "Notifications",
+  "@profileNotifications": {
+    "description": "Settings list item"
+  },
+  "profilePrivacy": "privacy",
+  "@profilePrivacy": {
+    "description": "Settings list item"
+  },
+  "profileBlockedUsers": "Blocked users",
+  "@profileBlockedUsers": {
+    "description": "Settings list item"
+  },
+  "profileDeleteMyAccount": "Delete my account",
+  "@profileDeleteMyAccount": {
+    "description": "Settings list item"
+  },
+  "profileSignOut": "Sign out",
+  "@profileSignOut": {
+    "description": "Settings list item"
+  },
+  "profileSignOutQuestion": "Sign out?",
+  "@profileSignOutQuestion": {
+    "description": "Sign-out confirmation dialog title (R7)"
+  },
+  "profileSignOutBody": "Your session will be closed on this device.",
+  "@profileSignOutBody": {
+    "description": "Sign-out confirmation dialog body (R7)"
+  },
+  "profileVersion": "Samay v1.0.0",
+  "@profileVersion": {
+    "description": "Version footer on the settings screen"
+  },
+  "settingsTheme": "Theme",
+  "@settingsTheme": {
+    "description": "Settings section label for the theme-mode picker"
+  },
+  "settingsThemeDark": "Dark",
+  "@settingsThemeDark": {
+    "description": "Theme picker option: always dark (the brand default)"
+  },
+  "settingsThemeSystem": "System",
+  "@settingsThemeSystem": {
+    "description": "Theme picker option: follow the system appearance"
+  },
+  "appThemeTitle": "App colour",
+  "@appThemeTitle": {
+    "description": "Settings row: the app-wide theme preset picker"
+  },
+  "appThemeSubtitle": "Pick the colour of the whole app",
+  "@appThemeSubtitle": {
+    "description": "Settings row subtitle for the app theme picker"
+  },
+  "appThemeClassic": "Classic",
+  "@appThemeClassic": {
+    "description": "App theme preset: the default black palette"
+  },
+  "appThemeMidnight": "Midnight",
+  "@appThemeMidnight": {
+    "description": "App theme preset name"
+  },
+  "appThemeForest": "Forest",
+  "@appThemeForest": {
+    "description": "App theme preset name"
+  },
+  "appThemeViolet": "Violet",
+  "@appThemeViolet": {
+    "description": "App theme preset name (paid tier)"
+  },
+  "appThemeEmber": "Ember",
+  "@appThemeEmber": {
+    "description": "App theme preset name (paid tier)"
+  },
+  "appThemeTeal": "Teal",
+  "@appThemeTeal": {
+    "description": "App theme preset name (premium tier)"
+  },
+  "appThemeRose": "Rose",
+  "@appThemeRose": {
+    "description": "App theme preset name (premium tier)"
+  },
+  "appThemeLockedPro": "Requires Pro",
+  "@appThemeLockedPro": {
+    "description": "Lock label on an app theme preset that needs Pro"
+  },
+  "appThemeLockedVip": "Requires VIP",
+  "@appThemeLockedVip": {
+    "description": "Lock label on an app theme preset that needs VIP"
+  },
+  "appThemeGroupFollowsApp": "Groups with no theme of their own use the app colour.",
+  "@appThemeGroupFollowsApp": {
+    "description": "Explainer under the app theme picker"
+  },
+  "settingsSectionAppearance": "Appearance",
+  "@settingsSectionAppearance": {
+    "description": "Settings section header for the visual preferences group (R6)"
+  },
+  "settingsSectionAccount": "Account",
+  "@settingsSectionAccount": {
+    "description": "Settings section header for the account rows group (R6)"
+  },
+  "settingsClearLocalData": "Clear local data",
+  "@settingsClearLocalData": {
+    "description": "Settings row that wipes all local caches and signs out"
+  },
+  "settingsClearLocalDataQuestion": "Clear local data?",
+  "@settingsClearLocalDataQuestion": {
+    "description": "Confirmation dialog title for clearing local data"
+  },
+  "settingsClearLocalDataBody": "Your session on this device will end and locally stored messages, notifications, photos and preferences will be deleted. Your account is not deleted.",
+  "@settingsClearLocalDataBody": {
+    "description": "Confirmation dialog body for clearing local data"
+  },
+  "settingsClearLocalDataDone": "Local data cleared",
+  "@settingsClearLocalDataDone": {
+    "description": "Snackbar after local data has been cleared"
+  },
+  "pushGenericTitle": "Samay",
+  "@pushGenericTitle": {
+    "description": "Generic local-notification title (no server content)"
+  },
+  "pushGenericBody": "New activity in Samay",
+  "@pushGenericBody": {
+    "description": "Generic local-notification body (no server content)"
+  },
+  "settingsPrivacyPolicyBody": "Your personal data is used only to operate Samay: sign you in, keep your groups and events running, and protect the community. It is never sold or shared with third parties for advertising.",
+  "@settingsPrivacyPolicyBody": {
+    "description": "Static privacy-policy body on the privacy info screen"
+  },
+  "settingsServiceTermsBody": "By using Samay you agree to behave respectfully: no harassment, no spam, and no inappropriate content. Misuse may lead to account suspension.",
+  "@settingsServiceTermsBody": {
+    "description": "Static service-terms body on the privacy info screen"
+  },
+  "notificationSettingsTitle": "notifications",
+  "@notificationSettingsTitle": {
+    "description": "Notification-settings screen app bar title"
+  },
+  "profileBio": "Bio",
+  "@profileBio": {
+    "description": "Bio input label"
+  },
+  "profileSaveChanges": "Save changes",
+  "@profileSaveChanges": {
+    "description": "Save-changes button label"
+  },
+  "profileChangePassword": "Change password",
+  "@profileChangePassword": {
+    "description": "Change-password button label"
+  },
+  "profileUpdatedSnack": "Profile updated",
+  "@profileUpdatedSnack": {
+    "description": "Snackbar after saving the profile"
+  },
+  "profileMyGroups": "Groups",
+  "@profileMyGroups": {
+    "description": "Profile section heading"
+  },
+  "profileNoGroupsYet": "You don't belong to any group yet",
+  "@profileNoGroupsYet": {
+    "description": "Empty state on the profile screen groups section"
+  },
+  "profileNoGroupsHint": "Create or join a group to see it here.",
+  "@profileNoGroupsHint": {
+    "description": "Empty-state hint on the profile screen groups section (R9)"
+  },
+  "profileNoBio": "No bio",
+  "@profileNoBio": {
+    "description": "Placeholder when a public profile has no bio"
+  },
+  "profileSharedGroups": "Shared groups",
+  "@profileSharedGroups": {
+    "description": "Public profile section heading"
+  },
+  "profileNoSharedGroups": "No shared groups",
+  "@profileNoSharedGroups": {
+    "description": "Empty state when there are no shared groups"
+  },
+  "profileFriendRequestSent": "Friend request sent",
+  "@profileFriendRequestSent": {
+    "description": "Snackbar after sending a friend request"
+  },
+  "profileRequestAccepted": "Request accepted",
+  "@profileRequestAccepted": {
+    "description": "Snackbar after accepting a friend request"
+  },
+  "profileAcceptError": "Error accepting request",
+  "@profileAcceptError": {
+    "description": "Snackbar when accepting a friend request fails"
+  },
+  "profileReport": "Report",
+  "@profileReport": {
+    "description": "Report menu item"
+  },
+  "profileBlock": "Block",
+  "@profileBlock": {
+    "description": "Block menu item on the public profile screen"
+  },
+  "profileCancelRequest": "Cancel request",
+  "@profileCancelRequest": {
+    "description": "Button to cancel an outgoing friend request"
+  },
+  "profileAccepting": "Accepting...",
+  "@profileAccepting": {
+    "description": "Accept button label while the request is being accepted"
+  },
+  "profileAcceptRequest": "Accept request",
+  "@profileAcceptRequest": {
+    "description": "Button to accept an incoming friend request"
+  },
+  "profileSending": "Sending...",
+  "@profileSending": {
+    "description": "Send button label while the request is being sent"
+  },
+  "profileAddFriend": "Add friend",
+  "@profileAddFriend": {
+    "description": "Button to send a friend request"
+  },
+  "profileReportTitle": "Report user",
+  "@profileReportTitle": {
+    "description": "Title of the report-user dialog"
+  },
+  "profileUserBlocked": "User blocked",
+  "@profileUserBlocked": {
+    "description": "Snackbar after blocking a user"
+  },
+  "profileBlockError": "Error blocking",
+  "@profileBlockError": {
+    "description": "Snackbar when blocking a user fails"
+  },
+  "profileUserUnblocked": "User unblocked",
+  "@profileUserUnblocked": {
+    "description": "Snackbar after unblocking a user"
+  },
+  "profileUnblockError": "Error unblocking",
+  "@profileUnblockError": {
+    "description": "Snackbar when unblocking a user fails"
+  },
+  "profileDeleteTitle": "delete",
+  "@profileDeleteTitle": {
+    "description": "Delete-account screen app bar title"
+  },
+  "profileDeleteBody": "This action is immediate and irreversible. Your account, profile, credentials, content, and tokens are deleted. Only pseudonymized shard/attendance records (5 years) and restricted report evidence (2 years; illegal content per law) are kept. There is no recovery window.",
+  "@profileDeleteBody": {
+    "description": "Delete-account confirmation dialog body"
+  },
+  "profileDeleteExplanation": "Deleting your account immediately removes your profile, credentials, content, friendships, memberships, and tokens. Only pseudonymized shard/attendance records (5 years) and restricted report evidence (2 years; illegal content per law) are kept. There is no recovery window.",
+  "@profileDeleteExplanation": {
+    "description": "Explanation of what happens when the account is deleted"
+  },
+  "profileDeleteNowLabel": "Delete my account permanently",
+  "@profileDeleteNowLabel": {
+    "description": "Immediate erasure button label"
+  },
+  "profileDeleteNowBody": "Your profile, credentials, content, and tokens are deleted. Only pseudonymized shard/attendance records (5 years) and restricted report evidence (2 years; illegal content per law) remain. This cannot be undone.",
+  "@profileDeleteNowBody": {
+    "description": "Immediate erasure explanation"
+  },
+  "profileDeleteNowQuestion": "Delete your account permanently?",
+  "@profileDeleteNowQuestion": {
+    "description": "Immediate erasure confirmation dialog title"
+  },
+  "profileExportData": "Export my data",
+  "@profileExportData": {
+    "description": "Settings row to export the user's data"
+  },
+  "profileExportTitle": "export",
+  "@profileExportTitle": {
+    "description": "Export screen app bar title"
+  },
+  "profileExportBody": "Save a copy of your profile, friendships, groups, events, shards, received messages (ciphertext), minigame answers, device tokens, and reports.",
+  "@profileExportBody": {
+    "description": "Export screen explanation"
+  },
+  "profileExportCta": "Generate file",
+  "@profileExportCta": {
+    "description": "Export action button"
+  },
+  "profileExportSuccess": "Export saved on this device and copied to the clipboard.",
+  "@profileExportSuccess": {
+    "description": "Export success message"
+  },
+  "profileExportError": "Export failed. Please try again.",
+  "@profileExportError": {
+    "description": "Export failure message"
+  },
+  "profileConfirmEmail": "Confirm your email to continue:",
+  "@profileConfirmEmail": {
+    "description": "Prompt asking the user to confirm their email"
+  },
+  "profileEmailMismatch": "The email doesn't match your account",
+  "@profileEmailMismatch": {
+    "description": "Snackbar when the confirmed email does not match"
+  },
+  "profileAvatarUpdatedSnack": "Profile photo updated",
+  "@profileAvatarUpdatedSnack": {
+    "description": "Snackbar after updating the profile photo"
+  },
+  "profileAvatarChange": "Change profile photo",
+  "@profileAvatarChange": {
+    "description": "Tooltip for the change-profile-photo button"
+  },
+  "paywallHeader": "Subscription",
+  "@paywallHeader": {
+    "description": "Paywall screen heading"
+  },
+  "paywallAllTiersVisible": "All plans are visible with no hidden pricing. Choose the one that fits you best.",
+  "@paywallAllTiersVisible": {
+    "description": "Paywall compliance note: all tiers visible (App Store)"
+  },
+  "paywallTierFree": "Free",
+  "@paywallTierFree": {
+    "description": "Free tier name"
+  },
+  "paywallTierPro": "PRO",
+  "@paywallTierPro": {
+    "description": "PRO tier name"
+  },
+  "paywallTierVip": "VIP",
+  "@paywallTierVip": {
+    "description": "VIP tier name"
+  },
+  "paywallPerMonth": "/mo",
+  "@paywallPerMonth": {
+    "description": "Monthly price suffix"
+  },
+  "paywallBillingMonthly": "Monthly",
+  "@paywallBillingMonthly": {
+    "description": "Billing-period toggle: monthly option"
+  },
+  "paywallBillingAnnual": "Annual",
+  "@paywallBillingAnnual": {
+    "description": "Billing-period toggle: annual option"
+  },
+  "paywallAnnualEquivalent": "{monthly} saving {percent}%",
+  "@paywallAnnualEquivalent": {
+    "description": "Annual option shown as the monthly equivalent with the computed savings percent",
+    "placeholders": {
+      "monthly": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallCurrentBadge": "Current",
+  "@paywallCurrentBadge": {
+    "description": "Badge marking the user's current tier"
+  },
+  "paywallRestore": "Restore purchases",
+  "@paywallRestore": {
+    "description": "Restore-purchases button label"
+  },
+  "paywallUpgradePro": "Upgrade to PRO",
+  "@paywallUpgradePro": {
+    "description": "Upgrade-to-PRO button label"
+  },
+  "paywallUpgradeVip": "Upgrade to VIP",
+  "@paywallUpgradeVip": {
+    "description": "Upgrade-to-VIP button label"
+  },
+  "paywallRowEvents": "Events per day",
+  "@paywallRowEvents": {
+    "description": "Tier comparison feature row: events per day"
+  },
+  "paywallRowGroups": "Max groups",
+  "@paywallRowGroups": {
+    "description": "Tier comparison feature row: maximum groups"
+  },
+  "paywallRowMembers": "Members per group",
+  "@paywallRowMembers": {
+    "description": "Tier comparison feature row: members per group"
+  },
+  "paywallRowPreshards": "Monthly preshards",
+  "@paywallRowPreshards": {
+    "description": "Tier comparison feature row: monthly preshards"
+  },
+  "paywallRowCosmetics": "Group cosmetics",
+  "@paywallRowCosmetics": {
+    "description": "Tier comparison feature row: group cosmetics"
+  },
+  "paywallRowRank": "Group rank",
+  "@paywallRowRank": {
+    "description": "Tier comparison feature row: group rank"
+  },
+  "paywallUnlimited": "Unlimited",
+  "@paywallUnlimited": {
+    "description": "Tier comparison cell value: unlimited"
+  },
+  "paywallLimited": "Limited",
+  "@paywallLimited": {
+    "description": "Tier comparison cell value: limited"
+  },
+  "paywallCosmeticsFull": "Full",
+  "@paywallCosmeticsFull": {
+    "description": "Tier comparison cell value: full cosmetics"
+  },
+  "paywallCosmeticsFullExclusive": "Full + exclusive",
+  "@paywallCosmeticsFullExclusive": {
+    "description": "Tier comparison cell value: full + exclusive cosmetics"
+  },
+  "paywallRankMicro": "micro",
+  "@paywallRankMicro": {
+    "description": "Tier comparison cell value: micro rank bracket"
+  },
+  "paywallRankUpToMedium": "up to medium",
+  "@paywallRankUpToMedium": {
+    "description": "Tier comparison cell value: up to the medium rank bracket"
+  },
+  "paywallRankAll": "all",
+  "@paywallRankAll": {
+    "description": "Tier comparison cell value: all rank brackets"
+  },
+  "routerRouteNotFound": "Route not found",
+  "@routerRouteNotFound": {
+    "description": "Router error screen title for unknown routes"
+  },
+  "routerRouteNotFoundBody": "The requested route doesn't exist or isn't available. Go back and try again.",
+  "@routerRouteNotFoundBody": {
+    "description": "Router error screen body for unknown routes"
+  },
+  "routerGroupNotFound": "The requested group was not found.",
+  "@routerGroupNotFound": {
+    "description": "Router error when the requested group does not exist"
+  },
+  "routerUserNotFound": "The requested user was not found.",
+  "@routerUserNotFound": {
+    "description": "Router error when the requested user does not exist"
+  },
+  "routerErrorTitle": "oops",
+  "@routerErrorTitle": {
+    "description": "Generic route error screen title"
+  },
+  "routerErrorBody": "This screen could not be shown. Go back and try again.",
+  "@routerErrorBody": {
+    "description": "Generic route error screen body"
+  },
+  "errorsNetwork": "Connection error. Check your internet.",
+  "@errorsNetwork": {
+    "description": "User-facing network error message"
+  },
+  "errorsUnauthorized": "Session expired. Sign in again.",
+  "@errorsUnauthorized": {
+    "description": "User-facing session-expired error message"
+  },
+  "errorsServer": "Server error. Try again.",
+  "@errorsServer": {
+    "description": "User-facing generic server error message"
+  },
+  "errorsInvalidData": "Invalid data. Check the fields.",
+  "@errorsInvalidData": {
+    "description": "User-facing invalid-data error message"
+  },
+  "errorsPermission": "You don't have permission to perform this action.",
+  "@errorsPermission": {
+    "description": "User-facing permission error message"
+  },
+  "errorsRateLimit": "Too many requests. Wait a moment.",
+  "@errorsRateLimit": {
+    "description": "User-facing rate-limit error message"
+  },
+  "errorsNotFound": "{resource} not found.",
+  "@errorsNotFound": {
+    "description": "User-facing not-found message naming the missing resource",
+    "placeholders": {
+      "resource": {
+        "type": "String"
+      }
+    }
+  },
+  "errorsNotFoundGeneric": "Not found.",
+  "@errorsNotFoundGeneric": {
+    "description": "User-facing generic not-found message"
+  },
+  "errorsEmailNotConfirmed": "Email not confirmed. Check your inbox.",
+  "@errorsEmailNotConfirmed": {
+    "description": "User-facing unconfirmed-email message"
+  },
+  "errorsInvalidEmail": "Invalid email address.",
+  "@errorsInvalidEmail": {
+    "description": "User-facing invalid-email message"
+  },
+  "errorsSamePassword": "Choose a different password.",
+  "@errorsSamePassword": {
+    "description": "User-facing same-password message"
+  },
+  "errorsOtpDisabled": "Code sign-in is disabled.",
+  "@errorsOtpDisabled": {
+    "description": "User-facing disabled-OTP message"
+  },
+  "errorsUserBanned": "Your account is suspended.",
+  "@errorsUserBanned": {
+    "description": "User-facing banned-account message"
+  },
+  "errorsReauthenticationNeeded": "Sign in again to continue.",
+  "@errorsReauthenticationNeeded": {
+    "description": "User-facing reauthentication-required message"
+  },
+  "errorsInvalidCredentials": "Invalid email or password",
+  "@errorsInvalidCredentials": {
+    "description": "User-facing invalid-credentials message"
+  },
+  "errorsOtpExpired": "The code has expired. Request a new one.",
+  "@errorsOtpExpired": {
+    "description": "User-facing expired-OTP message"
+  },
+  "errorsInvalidReference": "Invalid reference",
+  "@errorsInvalidReference": {
+    "description": "User-facing invalid-reference message"
+  },
+  "errorsAlreadyExists": "Already exists",
+  "@errorsAlreadyExists": {
+    "description": "User-facing duplicate-record message"
+  },
+  "errorsInvalidFormat": "Invalid format",
+  "@errorsInvalidFormat": {
+    "description": "User-facing invalid-format message"
+  },
+  "errorsGeneric": "An error occurred",
+  "@errorsGeneric": {
+    "description": "Generic error-presentation fallback message"
+  },
+  "notificationsTitle": "notifications",
+  "@notificationsTitle": {
+    "description": "Notification center app bar title"
+  },
+  "notificationSettingsFriendRequests": "Friend requests",
+  "@notificationSettingsFriendRequests": {
+    "description": "Notification preference toggle: friend requests"
+  },
+  "notificationsEmpty": "No notifications",
+  "@notificationsEmpty": {
+    "description": "Empty state when the user has no notifications"
+  },
+  "notificationsEmptyBody": "When you get updates, they'll show up here.",
+  "@notificationsEmptyBody": {
+    "description": "Empty-state body explaining where new notifications appear"
+  },
+  "notificationsMarkAllRead": "Mark all as read",
+  "@notificationsMarkAllRead": {
+    "description": "App-bar action that marks every notification as read"
+  },
+  "notificationsLoadError": "Couldn't load notifications",
+  "@notificationsLoadError": {
+    "description": "Error state when the notification history fails to load"
+  },
+  "notificationsTimeNow": "Now",
+  "@notificationsTimeNow": {
+    "description": "Relative timestamp for a notification created under a minute ago"
+  },
+  "notificationsTimeMinutes": "{minutes} min ago",
+  "@notificationsTimeMinutes": {
+    "description": "Relative timestamp in minutes",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsTimeHours": "{hours} h ago",
+  "@notificationsTimeHours": {
+    "description": "Relative timestamp in hours",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsTimeDays": "{days} d ago",
+  "@notificationsTimeDays": {
+    "description": "Relative timestamp in days",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "commonToday": "Today",
+  "@commonToday": {
+    "description": "Date separator chip label for messages sent today"
+  },
+  "commonYesterday": "Yesterday",
+  "@commonYesterday": {
+    "description": "Date separator chip label for messages sent yesterday"
+  },
+  "cosmeticsRequiresTier": "Requires {tier}",
+  "@cosmeticsRequiresTier": {
+    "description": "Tier-locked cosmetic card hint",
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "minigamesTitle": "games",
+  "@minigamesTitle": {
+    "description": "App bar title of the group minigames hub"
+  },
+  "minigamesGameTruthDare": "Truth or Dare",
+  "@minigamesGameTruthDare": {
+    "description": "Game #3 name (Truth or Dare)"
+  },
+  "minigamesTurnBarPrefix": "",
+  "@minigamesTurnBarPrefix": {
+    "description": "Small muted lead-in before the current subject's name in the play header (empty for English word order — the possessive rides the suffix)"
+  },
+  "minigamesTurnBarSuffix": "'s turn",
+  "@minigamesTurnBarSuffix": {
+    "description": "Small muted trailing words after the current subject's name in the play header (English: '{name}'s turn')."
+  },
+  "minigamesTruth": "Truth",
+  "@minigamesTruth": {
+    "description": "Button label for the truth (verdad) prompt kind"
+  },
+  "minigamesDare": "Dare",
+  "@minigamesDare": {
+    "description": "Button label for the dare (reto) prompt kind"
+  },
+  "minigamesAnswerPasarLine": "you can skip if you'd rather not answer",
+  "@minigamesAnswerPasarLine": {
+    "description": "Hint under the answer card that Pasar is available"
+  },
+  "minigamesFinished": "Game over!",
+  "@minigamesFinished": {
+    "description": "Finished state header on the play screen"
+  },
+  "minigamesPointsAmount": "{count} points",
+  "@minigamesPointsAmount": {
+    "description": "Leaderboard score label per ranked player",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchTooShort": "Type at least 2 characters to search",
+  "@searchTooShort": {
+    "description": "Validation message for a too-short search query (SR002)"
+  },
+  "featureUnavailableTitle": "Unavailable",
+  "@featureUnavailableTitle": {
+    "description": "Neutral flag-gate fallback heading (no coming-soon copy)"
+  },
+  "featureUnavailableBody": "This feature is not available yet.",
+  "@featureUnavailableBody": {
+    "description": "Neutral flag-gate fallback body"
+  },
+  "connectivityOfflineBanner": "No connection — data might not be up to date",
+  "@connectivityOfflineBanner": {
+    "description": "Global banner shown while the device has no network connection (I-67)"
+  },
+  "crashRecoveryBannerTitle": "The app recovered from an unexpected shutdown",
+  "@crashRecoveryBannerTitle": {
+    "description": "Dismissible banner shown after the app recovered from a previous crash (LOG-03)"
+  },
+  "minigamesLeaderboardTitle": "leaderboard",
+  "@minigamesLeaderboardTitle": {
+    "description": "Local leaderboard heading"
+  },
+  "legalOpenOnline": "View online",
+  "@legalOpenOnline": {
+    "description": "Legal screen action: open the policy in the browser"
+  },
+  "profileExportSaved": "Copy saved in the app storage:",
+  "@profileExportSaved": {
+    "description": "SEC-050: export file path shown to the user"
+  },
+  "notificationCategoryMarketing": "Promotions",
+  "notificationCategorySecurity": "Security",
+  "notificationCategoryModeration": "Moderation",
+  "notificationCategoryLegal": "Legal",
+  "notificationCategoryAlwaysOnTitle": "Always delivered",
+  "notificationCategoryAlwaysOn": "Always on",
+  "notificationSettingsServerNote": "These preferences are saved to your account.",
+  "notificationSettingsSaveError": "Could not save the preference.",
+  "profileMutedUsers": "Muted users",
+  "friendsNoneMuted": "No muted users",
+  "friendsUnmute": "Unmute",
+  "profileMute": "Mute",
+  "profileUnmute": "Unmute",
+  "profileUserMuted": "User muted",
+  "profileMuteError": "Error muting the user",
+  "reportTitle": "Report content",
+  "reportSent": "Thanks for reporting. We will review it.",
+  "reportCategoryHarassment": "Harassment or abuse",
+  "reportCategoryHate": "Hate speech",
+  "reportCategorySpam": "Spam",
+  "reportCategoryImpersonation": "Impersonation",
+  "reportCategoryNcii": "Non-consensual intimate images",
+  "reportCategoryThreat": "Credible threat",
+  "reportCategoryCsam": "Illegal content",
+  "reportCategoryOther": "Other",
+  "reportAvatar": "Report avatar",
+  "reportGroupCover": "Report group cover",
+  "appealsTitle": "Appeals",
+  "appealsEmpty": "You have no appeals",
+  "appealsSubmit": "Submit appeal",
+  "appealsMessageHint": "Explain why this decision should be reviewed (minimum 10 characters).",
+  "appealsSubmitted": "Appeal submitted. We will review it.",
+  "appealStatusOpen": "Open",
+  "appealStatusReviewing": "Under review",
+  "appealStatusUpheld": "Upheld",
+  "appealStatusOverturned": "Overturned",
+  "appealStatusClosed": "Closed",
+  "reportOutcomesTitle": "Your reports",
+  "reportOutcomeEmpty": "No report outcomes yet",
+  "bannedAppealCta": "Appeal this decision",
+  "bannedAppealTitle": "Submit a ban appeal",
+  "groupThemeTitle": "Group theme",
+  "groupThemePreview": "Preview",
+  "groupThemeControl": "Who can change it",
+  "groupThemeControlEveryone": "Everyone",
+  "groupThemeControlHostOnly": "Host only",
+  "groupThemeControlLocked": "Locked",
+  "groupThemePalette": "Palette",
+  "groupThemePaletteFree": "The free plan uses fixed black. Upgrade to PRO or VIP to pick colours.",
+  "groupThemeLockedHint": "The host locked the theme.",
+  "groupThemeSaved": "Theme updated",
+  "promptPacksTitle": "packs",
+  "@promptPacksTitle": {
+    "description": "Prompt-pack catalogue screen title"
+  },
+  "promptPacksEmpty": "No packs available yet",
+  "@promptPacksEmpty": {
+    "description": "Empty state when the pack catalogue has no rows"
+  },
+  "promptPacksCount": "{count} cards",
+  "@promptPacksCount": {
+    "description": "Number of prompts in a pack",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingTagline": "games to pass the time with friends",
+  "@onboardingTagline": {
+    "description": "Onboarding: one-line value proposition under the wordmark"
+  },
+  "onboardingConsent": "I confirm I am 18 or older and accept the",
+  "@onboardingConsent": {
+    "description": "Onboarding: the single combined 18+ and terms/privacy checkbox"
+  },
+  "onboardingStart": "accept",
+  "@onboardingStart": {
+    "description": "Onboarding: primary CTA that creates the guest session"
+  },
+  "onboardingDecline": "not now",
+  "@onboardingDecline": {
+    "description": "Onboarding: secondary action that declines consent (the X)"
+  },
+  "onboardingDeclinedTitle": "we can't let you in yet",
+  "@onboardingDeclinedTitle": {
+    "description": "Declined screen: headline explaining play requires consent"
+  },
+  "onboardingDeclinedBody": "To use Samay you have to confirm you are 18 or older and accept the terms and privacy policy. Nothing is saved until you do.",
+  "@onboardingDeclinedBody": {
+    "description": "Declined screen: body explaining nothing was recorded and consent is required"
+  },
+  "onboardingDeclinedBack": "back to the terms",
+  "@onboardingDeclinedBack": {
+    "description": "Declined screen: button returning to the consent screen"
+  },
+  "authSignInTitle": "sign in",
+  "@authSignInTitle": {
+    "description": "Optional account upgrade screen title (also used as the menu row)"
+  },
+  "authSignInBody": "You can play without an account. If you sign in with Apple or Google, your progress is saved and you get it back on another device.",
+  "@authSignInBody": {
+    "description": "Optional account upgrade: explains guest play and what signing in adds"
+  },
+  "minigamesLocalNeedPlayers": "Add at least two players.",
+  "@minigamesLocalNeedPlayers": {
+    "description": "Single-device setup error: fewer than two valid players"
+  },
+  "minigamesLocalNoPack": "No prompts are downloaded yet. Connect once to load the pack.",
+  "@minigamesLocalNoPack": {
+    "description": "Single-device setup error: the prompt pack cache is empty"
+  },
+  "minigamesLocalPlayerName": "Player {number}",
+  "@minigamesLocalPlayerName": {
+    "description": "Single-device setup: seat label; {number} is the 1-based seat index",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLocalAddPlayer": "Add player",
+  "@minigamesLocalAddPlayer": {
+    "description": "Single-device setup: adds another seat"
+  },
+  "minigamesLocalTie": "tie",
+  "@minigamesLocalTie": {
+    "description": "Single-device scoreboard: no unique winner"
+  },
+  "minigamesLocalPlayAgain": "play again",
+  "@minigamesLocalPlayAgain": {
+    "description": "Single-device scoreboard: returns to setup"
+  },
+  "minigamesLocalNoPrompt": "No prompt for this round.",
+  "@minigamesLocalNoPrompt": {
+    "description": "Single-device turn: pack has no prompt left"
+  },
+  "minigamesLocalDone": "Done",
+  "@minigamesLocalDone": {
+    "description": "Single-device turn: the player completed the prompt"
+  },
+  "minigamesLocalSkip": "Skip",
+  "@minigamesLocalSkip": {
+    "description": "Single-device turn: the player passed"
+  },
+  "onboardingAcceptTerms": "Terms",
+  "onboardingAcceptAnd": "and the",
+  "onboardingAcceptPrivacy": "Privacy Policy",
+  "minigamesPlayNow": "Play now",
+  "menuSocial": "social",
+  "@menuSocial": {
+    "description": "Games menu: opens friends and groups"
+  },
+  "menuPacks": "packs",
+  "@menuPacks": {
+    "description": "Games menu: opens the prompt-pack catalogue"
+  },
+  "menuNotifications": "notifications",
+  "@menuNotifications": {
+    "description": "Games menu: opens the notification center"
+  },
+  "menuProfile": "profile",
+  "@menuProfile": {
+    "description": "Games menu: opens the profile"
+  },
+  "menuSettings": "settings",
+  "@menuSettings": {
+    "description": "Games menu: opens settings"
+  },
+  "menuSignIn": "sign in",
+  "@menuSignIn": {
+    "description": "Games menu: optional Apple/Google sign-in (guests only)"
+  },
+  "minigamesLobbyPlayersQuestion": "How many are playing?",
+  "@minigamesLobbyPlayersQuestion": {
+    "description": "Lobby: asks for the player count before play"
+  },
+  "minigamesLobbyNamePrompt": "Enter your name or alias",
+  "@minigamesLobbyNamePrompt": {
+    "description": "Lobby: the prompt shown while collecting names"
+  },
+  "minigamesLobbyPassRight": "Pass the device to someone on your right",
+  "@minigamesLobbyPassRight": {
+    "description": "Lobby: instruction between names"
+  },
+  "minigamesLobbyNamesProgress": "{done} of {total}",
+  "@minigamesLobbyNamesProgress": {
+    "description": "Lobby: how many names are already entered",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLobbySaveGroupQuestion": "Save this group?",
+  "@minigamesLobbySaveGroupQuestion": {
+    "description": "Lobby: offers to save the roster for reuse"
+  },
+  "minigamesLobbySaveGroupHint": "You can reuse it on the next game night.",
+  "@minigamesLobbySaveGroupHint": {
+    "description": "Lobby: why saving helps"
+  },
+  "minigamesLobbySavedGroups": "Saved groups",
+  "@minigamesLobbySavedGroups": {
+    "description": "Lobby: saved-groups section heading"
+  },
+  "minigamesLobbyNoSavedGroups": "No saved groups yet.",
+  "@minigamesLobbyNoSavedGroups": {
+    "description": "Lobby: empty saved-groups state"
+  },
+  "minigamesLobbyUseGroup": "use",
+  "@minigamesLobbyUseGroup": {
+    "description": "Lobby: apply a saved group"
+  },
+  "minigamesLobbyPlayersTitle": "Players",
+  "@minigamesLobbyPlayersTitle": {
+    "description": "Lobby: roster heading"
+  },
+  "minigamesLobbyPlay": "play",
+  "@minigamesLobbyPlay": {
+    "description": "Lobby: big play button"
+  },
+  "minigamesLobbyNameRequired": "Enter a name.",
+  "@minigamesLobbyNameRequired": {
+    "description": "Lobby: blank name rejected"
+  },
+  "minigamesLobbyDeleteGroup": "Delete group",
+  "@minigamesLobbyDeleteGroup": {
+    "description": "Lobby: delete a saved group"
+  },
+  "commonSkip": "Skip",
+  "@commonSkip": {
+    "description": "Skips an optional step"
+  },
+  "minigamesLocalRoundOf": "round {round} of {total}",
+  "@minigamesLocalRoundOf": {
+    "description": "Local play: round counter",
+    "placeholders": {
+      "round": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLeaderboardEmpty": "No games played yet.",
+  "@minigamesLeaderboardEmpty": {
+    "description": "Local leaderboard empty state"
+  },
+  "minigamesLeaderboardGames": "{count} games",
+  "@minigamesLeaderboardGames": {
+    "description": "Local leaderboard: games played",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLobbyNeedPlayers": "You need at least two players.",
+  "@minigamesLobbyNeedPlayers": {
+    "description": "Lobby: cannot start with fewer than two players"
+  },
+  "minigamesLobbyEditTitle": "Change name",
+  "@minigamesLobbyEditTitle": {
+    "description": "Dialog title when renaming a player"
+  },
+  "minigamesLobbyAddTitle": "Add player",
+  "@minigamesLobbyAddTitle": {
+    "description": "Dialog title when adding a player"
+  },
+  "minigamesLobbyPlayerCount": "{count, plural, =1{1 player} other{{count} players}}",
+  "@minigamesLobbyPlayerCount": {
+    "description": "Roster: how many players are in the group",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLobbyCustomRounds": "Number of rounds…",
+  "@minigamesLobbyCustomRounds": {
+    "description": "Dialog title: type a custom round count"
+  },
+  "minigamesLocalRecent": "recent",
+  "@minigamesLocalRecent": {
+    "description": "Local leaderboard: heading of the most recent matches"
+  },
+  "minigamesLocalRecord": "{wins} wins · {played} games",
+  "@minigamesLocalRecord": {
+    "description": "Local leaderboard: a player's wins and games played",
+    "placeholders": {
+      "wins": {
+        "type": "int"
+      },
+      "played": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLocalRoundsPlayed": "{count} rounds",
+  "@minigamesLocalRoundsPlayed": {
+    "description": "Local scoreboard: rounds played in the match",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minigamesLobbyPlayedWith": "People you've played with",
+  "@minigamesLobbyPlayedWith": {
+    "description": "Lobby count step: heading of the known-player chips"
+  },
+  "minigamesLobbyRoundsPerPlayerTitle": "Rounds per player",
+  "@minigamesLobbyRoundsPerPlayerTitle": {
+    "description": "Lobby knobs: rounds are per player so every seat plays the same"
+  },
+  "minigamesLobbyRoundsTotal": "{count} rounds in total",
+  "@minigamesLobbyRoundsTotal": {
+    "description": "Lobby knobs: total rounds the table will play",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

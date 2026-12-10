@@ -1,0 +1,6 @@
+Juego presencial más pulido. Un teléfono, una mesa: la ronda de Verdad o Reto
+muestra la consigna en una tarjeta limpia con encabezado de turno en dos líneas,
+"Listo" para sumar y "Pasar" para saltar, y un contador de rondas por jugador.
+
+La preparación es más simple: escribe cuántos juegan, reutiliza un grupo guardado
+con un toque o agrega a quienes ya jugaron contigo.

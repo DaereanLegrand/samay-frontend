@@ -1,0 +1,8 @@
+Refined pass-the-phone play. The Verdad o Reto round now shows the prompt on a
+clean card with a two-line turn header, "Listo" to score and "Pasar" to skip,
+and a per-player round counter. Rounds are now per player (3/5/7 presets plus a
+pencil for any number), so everyone gets the same turns.
+
+Setup is leaner: type the player count, reuse a saved group with one tap, or
+add people you have played with before. The per-game page is a single "Jugar
+ahora" plus your matches.

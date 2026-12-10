@@ -1,0 +1,7 @@
+Inicio con juegos: la app abre en el mazo de cartas (arrastra para cambiar,
+toca para jugar). Elige cuántos juegan, un nombre por asiento y guarda el
+grupo para la próxima.
+
+- Verdad o Reto: pasa el teléfono, responde la consigna, toca "Listo" para
+  sumar o "Pasar" para saltar, con un contador de rondas por jugador.
+- Tabla de posiciones de tus partidas presenciales, guardada en el dispositivo.

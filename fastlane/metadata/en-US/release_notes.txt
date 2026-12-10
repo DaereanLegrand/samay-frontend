@@ -1,0 +1,6 @@
+Refined pass-the-phone play. One phone, one table: the Verdad o Reto round
+shows the prompt on a clean card with a two-line turn header, "Listo" to score
+and "Pasar" to skip, and a per-player round counter.
+
+Setup is leaner: type the player count, reuse a saved group with one tap, or
+add people you have played with before.
